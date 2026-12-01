@@ -175,6 +175,7 @@ struct IdentitySyncSheetView: View {
                                 .foregroundColor(.red)
                         }
                         .buttonStyle(.plain)
+                        .accessibilityLabel(String(localized: "identity.link.remove_device", defaultValue: "Remove linked device", comment: "Accessibility label for the button that removes a linked device"))
                     }
                 }
             }
